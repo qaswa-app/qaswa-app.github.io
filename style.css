@@ -1,0 +1,14 @@
+:root { --creme: #FBF5EC; --encre: #2B1D14; --encre2: #6B5545; --terra: #C4562F; --sable: #EADBC4; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--creme); color: var(--encre); font: 17px/1.6 "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+header img { width: 44px; height: 44px; border-radius: 12px; }
+header a { color: var(--encre); text-decoration: none; font-weight: 800; font-size: 22px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+p, li { color: var(--encre); }
+.date { color: var(--encre2); font-size: 15px; margin-bottom: 24px; }
+a { color: var(--terra); }
+.carte { background: #fff; border: 1px solid var(--sable); border-radius: 16px; padding: 18px 20px; margin: 16px 0; }
+nav { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--sable); font-size: 15px; }
